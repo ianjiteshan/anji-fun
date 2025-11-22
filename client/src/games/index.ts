@@ -1,0 +1,45 @@
+// Game exports - each game is lazy loaded
+export { default as RobotCheck } from './RobotCheck';
+export { default as InternetRoadtrip } from './InternetRoadtrip';
+export { default as StimulationClicker } from './StimulationClicker';
+export { default as InfiniteCraft } from './InfiniteCraft';
+export { default as InternetArtifacts } from './InternetArtifacts';
+export { default as PasswordGame } from './PasswordGame';
+export { default as SpaceElevator } from './SpaceElevator';
+export { default as AsteroidLauncher } from './AsteroidLauncher';
+export { default as PerfectCircle } from './PerfectCircle';
+export { default as StreetView } from './StreetView';
+export { default as DaysSinceIncident } from './DaysSinceIncident';
+export { default as DesignIPhone } from './DesignIPhone';
+export { default as TrolleyProblems } from './TrolleyProblems';
+export { default as EarthReviews } from './EarthReviews';
+export { default as SettleThis } from './SettleThis';
+export { default as AmbientChaos } from './AmbientChaos';
+export { default as Rocks } from './Rocks';
+export { default as SellSellSell } from './SellSellSell';
+export { default as UniverseForecast } from './UniverseForecast';
+export { default as AuctionGame } from './AuctionGame';
+export { default as PrintingMoney } from './PrintingMoney';
+export { default as LifeStats } from './LifeStats';
+export { default as DeepSea } from './DeepSea';
+export { default as SizeOfSpace } from './SizeOfSpace';
+export { default as SharePage } from './SharePage';
+export { default as DarkPatterns } from './DarkPatterns';
+export { default as WhoWasAlive } from './WhoWasAlive';
+export { default as WhereDayGoes } from './WhereDayGoes';
+export { default as LifeChecklist } from './LifeChecklist';
+export { default as SpeedTest } from './SpeedTest';
+export { default as Paper } from './Paper';
+export { default as DrawLogos } from './DrawLogos';
+export { default as Progress } from './Progress';
+export { default as SpendBillGates } from './SpendBillGates';
+export { default as BabyMap } from './BabyMap';
+
+// Original games
+export { default as PixelPainter } from './PixelPainter';
+export { default as EndlessTimer } from './EndlessTimer';
+export { default as GravityToss } from './GravityToss';
+export { default as SurpriseBox } from './SurpriseBox';
+export { default as ColorMixer } from './ColorMixer';
+export { default as MemoryMatch } from './MemoryMatch';
+export { default as BounceBall } from './BounceBall';
