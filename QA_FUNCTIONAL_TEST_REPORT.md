@@ -448,7 +448,6 @@ CSS: 35KB
 Fonts: 15KB
 Images: 0KB (SVG inline)
 ```
-
 ---
 
 **End of Functional Test Report**
